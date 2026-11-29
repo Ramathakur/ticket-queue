@@ -194,10 +194,6 @@ Approximate AI contribution: Approximately 40%.
 
 ## 12. Time Spent
 
-Approximate development time: 
-
-## 12. Time Spent
-
 **Total Development Time: Approximately 5 Hours**
 
 | Activity | Time Spent |
